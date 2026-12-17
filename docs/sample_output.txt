@@ -1,0 +1,20 @@
+Backtest on 2014 (trained on 2012-2013):
+
+                                     model    MAE  MAPE %  Daily peak error %  Improvement vs naive %
+      Seasonal naive (same hour last week) 342.76    7.05                8.79                    0.00
+Linear regression (calendar + temperature) 210.05    4.64                4.73                   34.19
+          Gradient boosting (all features) 135.84    2.89                3.16                   59.02
+
+Error by temperature band, Gradient boosting (all features):
+
+       MAPE %  hours
+band                
+<10°C    1.80    792
+10-15    2.11   3055
+15-20    2.97   3004
+20-25    3.99   1245
+25-30    4.70    437
+30-35    6.10    162
+35°C+    7.29     65
+
+Saved chart to /home/claude/projects/energy-demand-forecasting/docs/heatwave_week.png
